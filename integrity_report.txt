@@ -1,0 +1,14 @@
+
+Date: 2026-11-26 14:31:25.656061
+File: sample.txt
+Status: INTEGRITY VERIFIED
+Original Hash: d4b115d31b98dbd6bdecfb6ece2673fd4373f25def4d095503fcbe32b178b368
+Current Hash: d4b115d31b98dbd6bdecfb6ece2673fd4373f25def4d095503fcbe32b178b368
+--------------------------------------------------
+
+Date: 2026-11-26 14:32:59.170454
+File: sample.txt
+Status: FILE MODIFIED
+Original Hash: d4b115d31b98dbd6bdecfb6ece2673fd4373f25def4d095503fcbe32b178b368
+Current Hash: de1b4ba99f91f497cd7039e72e5201b9c7a149246fbffa605d6de5f9bb9ec60b
+--------------------------------------------------

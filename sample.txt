@@ -1,0 +1,3 @@
+This is my modified file.
+File integrity testing project.
+This file is used for SHA-256 verification.
